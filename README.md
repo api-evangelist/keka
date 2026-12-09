@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Keka is an Indian HR and payroll management platform providing a REST API for managing employee data, attendance, leave, payroll processing, expense management, and performance management. The API uses OAuth 2.0 authentication and supports webhooks for event-driven integrations.
+Keka is an Indian HR and payroll management platform that offers a comprehensive suite of cloud‑based tools for employee data management, attendance tracking, leave administration, payroll processing, expense handling, performance reviews, and talent acquisition. Its RESTful API enables developers to integrate these capabilities into custom applications, supporting OAuth 2.0 authentication, webhook notifications for real‑time events, and multi‑tenant architecture for secure, scalable deployments across enterprises of all sizes.
 
 **Areas:** Human Resources · Payroll · Attendance · Leave Management · Performance Management · Employee Management · India · HRMS
 
@@ -103,7 +103,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Keka Agentic Access](https://apis.io/agentic-access/keka/keka-agentic-access/)
+- [Keka HR Agentic Access](https://apis.io/agentic-access/keka/keka-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -115,7 +115,7 @@ The data models the API reads and writes.
 
 Example requests and responses.
 
-- [Keka Hr Api Examples](https://apis.io/examples/keka/keka-hr-api-examples/)
+- [Keka HR Hr Api Examples](https://apis.io/examples/keka/keka-hr-api-examples/)
 
 #### Collections (14)
 
@@ -136,42 +136,62 @@ Postman and Open Collection request collections.
 - [Keka HR Assets Requisitions API](https://apis.io/collections/keka/open-keka-requisitions-api/)
 - [Keka HR Assets Skills API](https://apis.io/collections/keka/open-keka-skills-api/)
 
-#### Governance rules (1)
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Keka HR Assets Api Phrasing Overlay](https://apis.io/overlays/keka/keka-assets-api-phrasing-overlay/)
+- [Keka HR Attendance Api Phrasing Overlay](https://apis.io/overlays/keka/keka-attendance-api-phrasing-overlay/)
+- [Keka HR Authentication Api Openapi Overlay](https://apis.io/overlays/keka/keka-authentication-api-openapi-overlay/)
+- [Keka HR Authentication Api Phrasing Overlay](https://apis.io/overlays/keka/keka-authentication-api-phrasing-overlay/)
+- [Keka HR Bgv Apis Api Phrasing Overlay](https://apis.io/overlays/keka/keka-bgv-apis-api-phrasing-overlay/)
+- [Keka HR Core Hr Api Phrasing Overlay](https://apis.io/overlays/keka/keka-core-hr-api-phrasing-overlay/)
+- [Keka HR Documents Api Phrasing Overlay](https://apis.io/overlays/keka/keka-documents-api-phrasing-overlay/)
+- [Keka HR Expense Api Phrasing Overlay](https://apis.io/overlays/keka/keka-expense-api-phrasing-overlay/)
+- [Keka HR Hire Api Phrasing Overlay](https://apis.io/overlays/keka/keka-hire-api-phrasing-overlay/)
+- [Keka HR Payroll Api Phrasing Overlay](https://apis.io/overlays/keka/keka-payroll-api-phrasing-overlay/)
+- [Keka HR Pms Api Phrasing Overlay](https://apis.io/overlays/keka/keka-pms-api-phrasing-overlay/)
+- [Keka HR Psa Api Phrasing Overlay](https://apis.io/overlays/keka/keka-psa-api-phrasing-overlay/)
+- [Keka HR Requisitions Api Phrasing Overlay](https://apis.io/overlays/keka/keka-requisitions-api-phrasing-overlay/)
+- [Keka HR Skills Api Phrasing Overlay](https://apis.io/overlays/keka/keka-skills-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Keka HR — jsonschema rules](https://apis.io/rules/keka/keka-jsonschema-spectral-rules/)
+- [Keka HR API Rules](https://apis.io/rules/keka/keka-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Keka Authentication](https://apis.io/security/keka/keka-authentication/)
-- [Keka Domain Security](https://apis.io/security/keka/keka-domain-security/)
+- [Keka HR Authentication](https://apis.io/security/keka/keka-authentication/)
+- [Keka HR Domain Security](https://apis.io/security/keka/keka-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Keka Scopes](https://apis.io/scopes/keka/keka-scopes/)
+- [Keka HR Scopes](https://apis.io/scopes/keka/keka-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Keka Plans Pricing](https://apis.io/plans/keka/keka-plans-pricing/)
+- [Keka HR Plans Pricing](https://apis.io/plans/keka/keka-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Keka Rate Limits](https://apis.io/rate-limits/keka/keka-rate-limits/)
+- [Keka HR Rate Limits](https://apis.io/rate-limits/keka/keka-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Keka Finops](https://apis.io/finops/keka/keka-finops/)
+- [Keka HR Finops](https://apis.io/finops/keka/keka-finops/)
 
 ## Where to find this API
 
@@ -179,24 +199,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.keka.com/)
 - [Documentation](https://developers.keka.com/)
+- [Getting started](https://developers.keka.com/docs/getting-started-for-customers)
 - [Pricing](https://www.keka.com/pricing)
+- [Sign up](https://www.keka.com/signup)
+- [Support](https://help.keka.com/)
 - [Blog](https://www.keka.com/blog)
+- [Security](https://www.keka.com/security)
+- [Trust centre](https://www.keka.com/trust)
+- [Terms of service](https://www.keka.com/terms-of-services)
+- [Privacy policy](https://www.keka.com/privacy-policy)
 - [Status](https://status.keka.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.0** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 45.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 22.4 |
-| Developer ergonomics | 19.0 |
-| Access clarity | 13.2 |
+| Operational transparency | 25.0 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 10.6 |
 
-**Agent readiness 47.8** — agent-ready (gated down from agent-native)
+**Agent readiness 48.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,7 +236,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -217,12 +244,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Employment & Payroll
+**Regulatory alignment 15.7** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/keka/](https://apis.io/providers/keka/).
 
